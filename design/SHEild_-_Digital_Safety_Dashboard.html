@@ -1,0 +1,799 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"error-container":"#ffdad6","inverse-primary":"#d3bbff","secondary-fixed":"#ffdadb","on-primary":"#ffffff","error":"#ba1a1a","outline-variant":"#ccc3d4","on-tertiary-fixed":"#1b1a29","on-tertiary-fixed-variant":"#464555","primary-fixed-dim":"#d3bbff","secondary-container":"#dc2c4f","surface-container-lowest":"#ffffff","on-surface":"#181445","surface-container-highest":"#e3dfff","inverse-surface":"#2d2a5b","on-primary-fixed":"#260059","on-primary-fixed-variant":"#572ba0","surface-variant":"#e3dfff","tertiary-fixed":"#e4e0f5","primary":"#340075","secondary":"#b90538","tertiary-fixed-dim":"#c7c4d8","inverse-on-surface":"#f3eeff","surface-tint":"#6f46b9","on-background":"#181445","on-secondary-fixed":"#40000d","on-secondary-container":"#fffbff","tertiary":"#262534","background":"#fcf8ff","on-tertiary-container":"#a8a5b8","on-primary-container":"#b994ff","on-error":"#ffffff","on-secondary":"#ffffff","secondary-fixed-dim":"#ffb2b7","surface-container-low":"#f6f2ff","on-tertiary":"#ffffff","surface-container":"#efebff","on-error-container":"#93000a","surface-dim":"#dad6ff","surface-bright":"#fcf8ff","on-secondary-fixed-variant":"#92002a","primary-container":"#4c1d95","surface":"#fcf8ff","tertiary-container":"#3c3b4b","outline":"#7b7483","primary-fixed":"#ebdcff","on-surface-variant":"#4a4452","surface-container-high":"#e9e5ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xl":"2.5rem","margin-lg":"3rem","gutter-lg":"2rem","space-xs":"0.25rem","space-lg":"1.5rem","space-md":"1rem","gutter-md":"1.5rem","margin":"1rem","space-sm":"0.5rem","gutter":"1rem","margin-md":"2rem"},"fontFamily":{"display-mobile":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-sm":["Inter"],"display":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"label-lg":["Inter"],"body-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"label-md":["Inter"]},"fontSize":{"display-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"28px","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.03em","fontWeight":"600"}],"display":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"700"}],"label-lg":["15px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"label-md":["13px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"500"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(76,29,149,0.05)]"><div class="max-w-[1180px] mx-auto px-margin md:px-margin-md lg:px-margin-lg"><div class="h-20 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm group" data-path="dashboard" href="#"><img alt="SHEild Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDmx3jQCeHeGQJYzBt_yhcox_xuLRX1YpFCsfPEA1cp8TdJsB9KvqbnRFB-kl6oSe3DH44WzndXO38CXmk-aMLaykZykCQNx50y-TQ7Rwoo7vzlfmcDg4dXfYsEjNQ5u4cX68khF1iDtfPx1-ilwDV9QdlQA4iID7uLODG2QXcudEyGeNggGUquw3AEBGiCinamLeENU1zcZafvPN42acCtLHqI7X1__EV0omMM9QiM"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight leading-none">SHEild</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium mt-0.5">Digital Safety Companion</span></div></a><div class="h-6 w-px bg-surface-container-high hidden xl:block"></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-sm"><a aria-current="page" class="px-space-md py-space-sm rounded-full transition-colors bg-primary-container text-on-primary font-semibold shadow-sm" data-path="dashboard" href="#">Dashboard</a><a class="font-label-md text-label-md px-space-md py-space-sm rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="ai-threat-scanner" href="#">AI Threat Scanner</a><a class="font-label-md text-label-md px-space-md py-space-sm rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="evidence-vault" href="#">Evidence Vault</a><a class="font-label-md text-label-md px-space-md py-space-sm rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="identity-protection" href="#">Identity Protection</a><a class="font-label-md text-label-md px-space-md py-space-sm rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reporting-and-help" href="#">Reporting &amp; Help</a><a class="font-label-md text-label-md px-space-md py-space-sm rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="safety-academy" href="#">Safety Academy</a></nav></div><div class="flex items-center gap-space-sm"><div class="relative hidden lg:flex items-center bg-surface-container-low rounded-full px-space-sm py-1.5"><span class="material-symbols-outlined text-[18px] text-on-surface-variant mr-1.5">language</span><select aria-label="Select Language" class="font-label-sm text-label-sm bg-transparent text-on-surface focus:outline-none cursor-pointer pr-1"><option value="en">English</option><option value="hi">हिंदी / Hindi</option><option value="te">తెలుగు / Telugu</option><option value="ta">தமிழ் / Tamil</option><option value="kn">ಕನ್ನಡ / Kannada</option><option value="ml">മലയാളം / Malayalam</option><option value="bn">বাংলা / Bengali</option><option value="mr">मराठी / Marathi</option><option value="ur">اردو / Urdu</option></select></div><button aria-label="Toggle Accessibility Mode" class="hidden sm:flex items-center gap-1.5 bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface px-space-sm py-1.5 rounded-full transition-colors" title="Toggle Accessibility Mode" type="button"><span class="material-symbols-outlined text-[18px]">contrast</span><span class="font-label-sm text-label-sm hidden md:inline">Accessibility</span></button><button class="flex items-center gap-2 bg-tertiary-fixed text-primary px-space-md py-1.5 rounded-full shadow-[0_4px_16px_-2px_rgba(76,29,149,0.08)] hover:bg-primary-fixed transition-all group" type="button"><span class="relative flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span></span><span class="material-symbols-outlined text-[20px] text-primary group-hover:scale-110 transition-transform">mic</span><span class="font-label-sm text-label-sm font-semibold tracking-wide">Voice Assistant</span></button><div class="hidden 2xl:flex items-center gap-1 bg-secondary-fixed text-on-secondary-fixed px-space-md py-1.5 rounded-full"><span class="material-symbols-outlined text-[16px] text-secondary font-semibold">sos</span><span class="font-label-sm text-label-sm font-semibold">112 | 1930 | 181</span></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-surface-container-high" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGRIDXNvn2vv6HK3wWmDfSNa0nebjZz9MxE77sf6Sk0p5fEkkvYEw8Zo7QU5GP9T517UNZxav0hPfK1r0Qi3LtKE0N8Ve2bP5tdAnnfLsBvqYeiQnjQC31R7w83uibXT_tbYpMe87flKncsVTdqwWjRKaqMNj-bS5qNHnofanYifXfOVxVuQPiPRrlUa1Z7E6TJo4nG-O9NE4_vmCMytTD_dCWcd57IY2WlM1ioIA"><span class="absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-emerald-500 ring-2 ring-surface" title="Protected &amp; Private"></span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-sm text-label-sm font-semibold text-on-surface leading-tight">Safe Session</span><span class="font-label-sm text-[10px] text-on-surface-variant leading-tight">Protected &amp; Private</span></div></div></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-140px)]"><div class="flex flex-col w-full">
+<div class="max-w-[1180px] mx-auto px-margin md:px-margin-md lg:px-margin-lg py-space-md md:py-space-lg w-full flex flex-col gap-space-lg">
+<!-- Top Emergency Helpline Quick-Bar -->
+<div class="w-full bg-secondary-fixed text-on-secondary-fixed rounded-2xl p-space-md shadow-sm flex flex-col lg:flex-row items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm text-left w-full lg:w-auto">
+<span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-secondary text-on-secondary shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">shield_with_heart</span>
+</span>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg font-bold tracking-tight">Immediate Safety Helplines (India)</span>
+<span class="bg-surface/80 text-secondary text-[11px] font-semibold px-2 py-0.5 rounded-full uppercase tracking-wider">Toll-Free 24x7</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-secondary-fixed-variant truncate">Confidential, toll-free assistance for legal, cyber, and physical emergencies.</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs w-full lg:w-auto justify-start lg:justify-end">
+<a class="flex items-center gap-1.5 px-space-md py-1.5 bg-surface text-secondary hover:bg-surface-container-lowest font-label-md text-label-md font-semibold rounded-full shadow-sm transition-all hover:scale-105 active:scale-95" href="tel:1930">
+<span class="material-symbols-outlined text-[18px]">phone_in_talk</span>
+<span>1930 <span class="font-normal text-on-surface-variant text-label-sm">(Cyber Fraud)</span></span>
+</a>
+<a class="flex items-center gap-1.5 px-space-md py-1.5 bg-surface text-secondary hover:bg-surface-container-lowest font-label-md text-label-md font-semibold rounded-full shadow-sm transition-all hover:scale-105 active:scale-95" href="tel:181">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+<span>181 <span class="font-normal text-on-surface-variant text-label-sm">(Women Helpline)</span></span>
+</a>
+<a class="flex items-center gap-1.5 px-space-md py-1.5 bg-surface text-secondary hover:bg-surface-container-lowest font-label-md text-label-md font-semibold rounded-full shadow-sm transition-all hover:scale-105 active:scale-95" href="tel:112">
+<span class="material-symbols-outlined text-[18px]">emergency</span>
+<span>112 <span class="font-normal text-on-surface-variant text-label-sm">(National Police)</span></span>
+</a>
+<a class="flex items-center gap-1 px-space-md py-1.5 bg-secondary text-on-secondary hover:bg-on-secondary-fixed-variant font-label-md text-label-md font-medium rounded-full shadow-sm transition-all" href="https://cybercrime.gov.in" rel="noopener noreferrer" target="_blank">
+<span>cybercrime.gov.in</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Hero Reassurance & Voice Companion Section -->
+<div class="relative w-full rounded-2xl bg-surface-container-lowest shadow-md overflow-hidden p-space-md md:p-space-xl">
+<div class="absolute -right-24 -top-24 w-96 h-96 bg-primary-fixed/30 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -left-20 -bottom-20 w-80 h-80 bg-secondary-fixed/40 rounded-full blur-3xl pointer-events-none"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Reassuring Greeting -->
+<div class="lg:col-span-7 flex flex-col gap-space-sm">
+<div class="inline-flex items-center gap-2 self-start bg-primary-fixed px-3 py-1 rounded-full text-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span>Zero-Knowledge Encryption Active</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">
+            Hello, Ananya! I'm SHEild.
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+            I'm here to keep you safe, informed, and in control online. Your scans, vault items, and questions remain encrypted directly on your device.
+          </p>
+<!-- Status badge indicator -->
+<div class="mt-space-xs flex flex-wrap items-center gap-space-sm p-space-sm bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-2">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-600"></span>
+</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Private Sanctuary Active</span>
+</div>
+<span class="text-outline-variant hidden sm:inline">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">No tracking</span>
+<span class="text-outline-variant hidden sm:inline">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">No screenshots uploaded to external AI</span>
+</div>
+</div>
+<!-- Voice Companion Interactive Card -->
+<div class="lg:col-span-5 flex flex-col bg-surface-container rounded-2xl p-space-md shadow-sm">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">record_voice_over</span>
+<span class="font-headline-sm text-headline-sm text-primary">SHEild Voice Companion</span>
+</div>
+<span class="font-label-sm text-label-sm bg-primary-container text-on-primary px-2 py-0.5 rounded-full">Listening Ready</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Speak naturally in your preferred language or tap a prompt:
+          </p>
+<!-- Waveform visualizer & mic trigger -->
+<div class="my-space-md flex items-center justify-between gap-space-md bg-surface-container-lowest p-space-sm rounded-xl">
+<div aria-label="Audio Waveform" class="flex items-center gap-1.5 flex-1 h-8 px-2 overflow-hidden" id="waveform-container">
+<span class="w-1 bg-primary/40 h-3 rounded-full animate-pulse"></span>
+<span class="w-1 bg-primary/70 h-5 rounded-full animate-pulse" style="animation-delay: 100ms"></span>
+<span class="w-1 bg-primary h-7 rounded-full animate-pulse" style="animation-delay: 200ms"></span>
+<span class="w-1 bg-secondary h-4 rounded-full animate-pulse" style="animation-delay: 150ms"></span>
+<span class="w-1 bg-primary/90 h-6 rounded-full animate-pulse" style="animation-delay: 300ms"></span>
+<span class="w-1 bg-primary/60 h-4 rounded-full animate-pulse" style="animation-delay: 180ms"></span>
+<span class="w-1 bg-secondary/80 h-6 rounded-full animate-pulse" style="animation-delay: 250ms"></span>
+<span class="w-1 bg-primary h-8 rounded-full animate-pulse" style="animation-delay: 400ms"></span>
+<span class="w-1 bg-primary/50 h-3 rounded-full animate-pulse" style="animation-delay: 120ms"></span>
+</div>
+<button aria-label="Activate Voice Assistant" class="h-12 w-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-md hover:scale-105 active:scale-95 transition-all group shrink-0" id="mic-main-button" type="button">
+<span class="material-symbols-outlined text-[24px] group-hover:rotate-12 transition-transform">mic</span>
+</button>
+</div>
+<!-- Quick command interactive chips -->
+<div class="flex flex-wrap gap-1.5">
+<button class="voice-chip font-label-sm text-label-sm bg-surface-container-highest hover:bg-primary-fixed text-primary px-2.5 py-1 rounded-full transition-colors flex items-center gap-1" data-command="Check this WhatsApp chat" type="button">
+<span>“Check WhatsApp chat”</span>
+</button>
+<button class="voice-chip font-label-sm text-label-sm bg-surface-container-highest hover:bg-primary-fixed text-primary px-2.5 py-1 rounded-full transition-colors flex items-center gap-1" data-command="Is this Instagram link safe?" type="button">
+<span>“Is this link safe?”</span>
+</button>
+<button class="voice-chip font-label-sm text-label-sm bg-surface-container-highest hover:bg-primary-fixed text-primary px-2.5 py-1 rounded-full transition-colors flex items-center gap-1" data-command="Change language to Telugu" type="button">
+<span>“Telugu / తెలుగు”</span>
+</button>
+<button class="voice-chip font-label-sm text-label-sm bg-surface-container-highest hover:bg-primary-fixed text-primary px-2.5 py-1 rounded-full transition-colors flex items-center gap-1" data-command="Explain 1930 helpline" type="button">
+<span>“Explain 1930”</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Digital Safety Readiness Score + Supportive Insights -->
+<div class="w-full bg-surface-container-lowest rounded-2xl p-space-md md:p-space-lg shadow-sm">
+<div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<!-- Circular Progress Ring (Inline SVG) -->
+<div class="relative w-20 h-20 shrink-0 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90" viewBox="0 0 72 72">
+<circle class="text-surface-container-highest stroke-current" cx="36" cy="36" fill="transparent" r="30" stroke-width="7"></circle>
+<circle class="text-primary stroke-current" cx="36" cy="36" fill="transparent" r="30" stroke-dasharray="188.5" stroke-dashoffset="28.2" stroke-linecap="round" stroke-width="7"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-headline-sm text-headline-sm font-bold text-primary leading-none">85%</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant font-medium mt-0.5">READINESS</span>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">Your Safety Readiness: Strong</span>
+<span class="bg-surface-container-high text-primary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full font-semibold">Empowered</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+              Great proactive posture! You have strong defenses against common impersonation and phishing tactics.
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-2 w-full lg:w-auto">
+<button class="w-full lg:w-auto px-space-md py-2 bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md font-semibold rounded-full shadow-sm transition-all text-center" type="button">
+            Run 60-Second Security Check
+          </button>
+</div>
+</div>
+<!-- Checklist Chips Breakdown -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm mt-space-md pt-space-md border-t-0">
+<div class="flex items-center gap-2.5 p-space-sm bg-surface-container-low rounded-xl">
+<span class="material-symbols-outlined text-emerald-600 text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">WhatsApp Two-Step Active</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">PIN verified 4 days ago</span>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-space-sm bg-surface-container-low rounded-xl">
+<span class="material-symbols-outlined text-emerald-600 text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Instagram Profile Locked</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Non-followers cannot view photos</span>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-space-sm bg-surface-container-highest rounded-xl">
+<span class="material-symbols-outlined text-secondary text-[20px]">notification_important</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">1 Suggested Improvement</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Review LinkedIn visibility &amp; email privacy</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section Heading: Core Shield Tools -->
+<div class="flex items-center justify-between pt-space-xs">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Active Protection Tools</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Instant, private diagnosis tools designed with empathy and precision.</p>
+</div>
+<!-- Quick Dialect Reader Trigger -->
+<div class="hidden md:flex items-center gap-1.5 bg-surface-container-low px-3 py-1.5 rounded-full text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">translate</span>
+<span>Screen Audio: Hindi, Telugu, Tamil, Bengali, English</span>
+</div>
+</div>
+<!-- Six Core Feature Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Card 1: Check Suspicious Message -->
+<div class="group relative flex flex-col justify-between bg-surface-container-lowest hover:bg-surface-container-low rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">chat_bubble_outline</span>
+</div>
+<button aria-label="Read description aloud" class="text-on-surface-variant hover:text-primary p-1.5 rounded-full hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+</button>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-primary">AI Threat Scanner</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Check a Suspicious Message</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Paste messages from WhatsApp, SMS, or Telegram. Detect subtle harassment, blackmail intimidation, deepfake extortion, or loan app predatory threats.
+            </p>
+</div>
+<!-- Feature indicator chips -->
+<div class="flex flex-wrap gap-1 mt-1">
+<span class="bg-surface-container-high text-primary px-2 py-0.5 rounded text-[11px] font-medium">Predatory Tone</span>
+<span class="bg-surface-container-high text-primary px-2 py-0.5 rounded text-[11px] font-medium">Blackmail Alert</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm">
+<a class="w-full flex items-center justify-center gap-2 py-2.5 px-space-md rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md font-semibold transition-all" href="#">
+<span>Scan Message</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 2: Check Suspicious Link -->
+<div class="group relative flex flex-col justify-between bg-surface-container-lowest hover:bg-surface-container-low rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">link</span>
+</div>
+<button aria-label="Read description aloud" class="text-on-surface-variant hover:text-primary p-1.5 rounded-full hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+</button>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-secondary">Safe Link Guard</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Check a Suspicious Link</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Examine URLs safely in our sandbox without visiting them. Catch lookalike banking portals, APK malware traps, and unauthorized credential harvest pages.
+            </p>
+</div>
+<div class="flex flex-wrap gap-1 mt-1">
+<span class="bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded text-[11px] font-medium">Domain Impersonation</span>
+<span class="bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded text-[11px] font-medium">Credential Traps</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm">
+<a class="w-full flex items-center justify-center gap-2 py-2.5 px-space-md rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md font-semibold transition-all" href="#">
+<span>Verify URL</span>
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</a>
+</div>
+</div>
+<!-- Card 3: Protect My Identity -->
+<div class="group relative flex flex-col justify-between bg-surface-container-lowest hover:bg-surface-container-low rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">face</span>
+</div>
+<button aria-label="Read description aloud" class="text-on-surface-variant hover:text-primary p-1.5 rounded-full hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+</button>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-primary">Identity Shield</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Protect My Identity</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Actionable guides to handle impersonator accounts, unauthorized photo uploads, deepfake face-swaps, and automated social media lockdown workflows.
+            </p>
+</div>
+<div class="flex flex-wrap gap-1 mt-1">
+<span class="bg-surface-container-high text-primary px-2 py-0.5 rounded text-[11px] font-medium">Fake Profiles</span>
+<span class="bg-surface-container-high text-primary px-2 py-0.5 rounded text-[11px] font-medium">Takedown Scripts</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm">
+<a class="w-full flex items-center justify-center gap-2 py-2.5 px-space-md rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md font-semibold transition-all" href="#">
+<span>Review Security</span>
+<span class="material-symbols-outlined text-[18px]">lock_reset</span>
+</a>
+</div>
+</div>
+<!-- Card 4: Save Evidence Vault -->
+<div class="group relative flex flex-col justify-between bg-surface-container-lowest hover:bg-surface-container-low rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed-dim flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">folder_special</span>
+</div>
+<button aria-label="Read description aloud" class="text-on-surface-variant hover:text-primary p-1.5 rounded-full hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+</button>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-primary">Forensic Preservation</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Save Evidence Vault</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Cryptographically seal chat screenshots, sender handles, phone numbers, and timestamps conforming to Indian Evidence Act standards for legal filings.
+            </p>
+</div>
+<div class="flex flex-wrap gap-1 mt-1">
+<span class="bg-surface-container-high text-primary px-2 py-0.5 rounded text-[11px] font-medium">Timestamp Hashing</span>
+<span class="bg-surface-container-high text-primary px-2 py-0.5 rounded text-[11px] font-medium">Export Ready</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm">
+<a class="w-full flex items-center justify-center gap-2 py-2.5 px-space-md rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md font-semibold transition-all" href="#">
+<span>Open Vault</span>
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</a>
+</div>
+</div>
+<!-- Card 5: Get Help & Report -->
+<div class="group relative flex flex-col justify-between bg-surface-container-lowest hover:bg-surface-container-low rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">support</span>
+</div>
+<button aria-label="Read description aloud" class="text-on-surface-variant hover:text-primary p-1.5 rounded-full hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+</button>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-secondary">Guided Complaint Filing</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Get Help &amp; Report</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Gentle step-by-step assistance to log cyber harassment, financial theft, or stalking with India's 1930 Cyber Fraud portal, 181, or local cyber cells.
+            </p>
+</div>
+<div class="flex flex-wrap gap-1 mt-1">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded text-[11px] font-medium">1930 Cyber Cell</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded text-[11px] font-medium">Anonymous Help</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm">
+<a class="w-full flex items-center justify-center gap-2 py-2.5 px-space-md rounded-full bg-secondary hover:bg-on-secondary-fixed-variant text-on-secondary font-label-md text-label-md font-semibold transition-all" href="#">
+<span>Start Report</span>
+<span class="material-symbols-outlined text-[18px]">assignment_turned_in</span>
+</a>
+</div>
+</div>
+<!-- Card 6: Learn Digital Safety -->
+<div class="group relative flex flex-col justify-between bg-surface-container-lowest hover:bg-surface-container-low rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">school</span>
+</div>
+<button aria-label="Read description aloud" class="text-on-surface-variant hover:text-primary p-1.5 rounded-full hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+</button>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-primary">Safety Academy</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Learn Digital Safety</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Empowering 3-minute interactive stories, audio flashcards, and scenario quizzes to recognize digital honeytraps, phishing tricks, and camera permissions.
+            </p>
+</div>
+<div class="flex flex-wrap gap-1 mt-1">
+<span class="bg-surface-container-high text-primary px-2 py-0.5 rounded text-[11px] font-medium">Voice Lessons</span>
+<span class="bg-surface-container-high text-primary px-2 py-0.5 rounded text-[11px] font-medium">Certificate Badges</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm">
+<a class="w-full flex items-center justify-center gap-2 py-2.5 px-space-md rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md font-semibold transition-all" href="#">
+<span>Explore Lessons</span>
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Asymmetric Section: Recent Activity & Live Safety Radar -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md items-stretch">
+<!-- Left: Recent Timeline of Safety Actions (7 cols) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-2xl p-space-md md:p-space-lg shadow-sm flex flex-col justify-between">
+<div class="flex flex-col">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">history</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Your Recent Safety Activity</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Stored on device</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+            All activity is recorded locally for your personal documentation. SHEild servers cannot read these entries.
+          </p>
+<!-- Timeline Items -->
+<div class="flex flex-col gap-space-sm">
+<!-- Timeline Item 1 -->
+<div class="flex items-start gap-3 p-space-sm bg-surface-container-low rounded-xl">
+<div class="h-9 w-9 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Checked Suspicious SMS (+91 98765 43210)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant shrink-0">Today, 11:20 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                  Detected as fake lottery gift scam. Low threat to your personal identity. Safely dismissed and blocked.
+                </p>
+</div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="flex items-start gap-3 p-space-sm bg-surface-container-low rounded-xl">
+<div class="h-9 w-9 rounded-full bg-primary-fixed text-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">inventory_2</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Saved Screenshot to Private Vault</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant shrink-0">Yesterday, 4:45 PM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                  Logged unsolicited Instagram direct message from @unknown_shadow. Sealed with SHA-256 integrity timestamp.
+                </p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<a class="font-label-md text-label-md font-semibold text-primary hover:text-on-primary-fixed-variant flex items-center gap-1" href="#">
+<span>View Full Timeline Archive</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-error transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">delete_sweep</span>
+<span>Clear Local History</span>
+</button>
+</div>
+</div>
+<!-- Right: Empathetic Community & Safety Spotlights (5 cols) -->
+<div class="lg:col-span-5 bg-surface-container-lowest rounded-2xl p-space-md md:p-space-lg shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-primary">Safety Academy Spotlight</span>
+<span class="bg-primary-fixed text-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full font-semibold">New Audio Course</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Recognizing Impersonation on Messaging Apps</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Learn how attackers use temporary numbers and cloned profile photos of college friends to request urgent funds via UPI.
+          </p>
+<div class="relative w-full h-36 rounded-xl overflow-hidden mt-1 shadow-inner">
+<img class="w-full h-full object-cover" data-alt="A confident young woman sitting in a sunlit warm living room using her smartphone calmly, soft purple and coral ambient lighting, modern aesthetic, reassuring and protective mood, ultra high quality realistic photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTuROJLacdxBC5SKOBILFlIXMm6iOGIr5MeJYB085-UsDqESRyXGZEt97gN3Sy3TjXalaR9LnRH3kehb6xGAlRMFbm-ONqJ5vCOmL92jFWx_ZOaavsrEXSr-B-oEHpfqZbshg6UNF7p735jWEk_lkflGAl2r0tz_WBP25y01t-dTSCuh3no97SBz6FLwjO85duYOt-SMoDHaG81GWZlX-XcewSE58yRdMQ1pICywA">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent flex items-end p-3">
+<div class="flex items-center gap-2 text-on-primary">
+<span class="material-symbols-outlined text-[20px]">headphones</span>
+<span class="font-label-sm text-label-sm font-medium">3-minute listen • Available in 9 languages</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between gap-space-sm">
+<button class="w-full py-2.5 px-space-md rounded-full bg-surface-container-high hover:bg-primary-fixed text-primary font-label-md text-label-md font-semibold transition-all flex items-center justify-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[18px]">play_arrow</span>
+<span>Listen Now</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Multilingual Quick-Bar and Language Support Statement -->
+<div class="w-full bg-surface-container-low rounded-2xl p-space-md md:p-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="h-10 w-10 rounded-full bg-surface-container-highest text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Inclusive by Design • Accessible Across India</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Every safety test, report, and guide is translated and voice-narrated natively.</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-1.5 justify-center md:justify-end">
+<span class="px-2.5 py-1 bg-surface-container-highest text-on-surface text-label-sm font-medium rounded-full cursor-pointer hover:bg-primary hover:text-on-primary transition-all">English</span>
+<span class="px-2.5 py-1 bg-surface-container-highest text-on-surface text-label-sm font-medium rounded-full cursor-pointer hover:bg-primary hover:text-on-primary transition-all">हिंदी (Hindi)</span>
+<span class="px-2.5 py-1 bg-surface-container-highest text-on-surface text-label-sm font-medium rounded-full cursor-pointer hover:bg-primary hover:text-on-primary transition-all">తెలుగు (Telugu)</span>
+<span class="px-2.5 py-1 bg-surface-container-highest text-on-surface text-label-sm font-medium rounded-full cursor-pointer hover:bg-primary hover:text-on-primary transition-all">தமிழ் (Tamil)</span>
+<span class="px-2.5 py-1 bg-surface-container-highest text-on-surface text-label-sm font-medium rounded-full cursor-pointer hover:bg-primary hover:text-on-primary transition-all">ಕನ್ನಡ (Kannada)</span>
+<span class="px-2.5 py-1 bg-surface-container-highest text-on-surface text-label-sm font-medium rounded-full cursor-pointer hover:bg-primary hover:text-on-primary transition-all">മലയാളം (Malayalam)</span>
+<span class="px-2.5 py-1 bg-surface-container-highest text-on-surface text-label-sm font-medium rounded-full cursor-pointer hover:bg-primary hover:text-on-primary transition-all">বাংলা (Bengali)</span>
+<span class="px-2.5 py-1 bg-surface-container-highest text-on-surface text-label-sm font-medium rounded-full cursor-pointer hover:bg-primary hover:text-on-primary transition-all">मराठी (Marathi)</span>
+<span class="px-2.5 py-1 bg-surface-container-highest text-on-surface text-label-sm font-medium rounded-full cursor-pointer hover:bg-primary hover:text-on-primary transition-all">اردو (Urdu)</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple interactive feedback for voice chips & mic button
+  document.addEventListener('DOMContentLoaded', () => {
+    const micButton = document.getElementById('mic-main-button');
+    const waveform = document.getElementById('waveform-container');
+    const chips = document.querySelectorAll('.voice-chip');
+
+    let isListening = false;
+
+    if (micButton) {
+      micButton.addEventListener('click', () => {
+        isListening = !isListening;
+        if (isListening) {
+          micButton.classList.remove('bg-primary-container');
+          micButton.classList.add('bg-secondary');
+          if (waveform) {
+            waveform.classList.add('scale-105');
+          }
+        } else {
+          micButton.classList.remove('bg-secondary');
+          micButton.classList.add('bg-primary-container');
+          if (waveform) {
+            waveform.classList.remove('scale-105');
+          }
+        }
+      });
+    }
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        const cmd = chip.getAttribute('data-command');
+        if (cmd && micButton) {
+          micButton.classList.add('ring-4', 'ring-primary-fixed');
+          setTimeout(() => {
+            micButton.classList.remove('ring-4', 'ring-primary-fixed');
+          }, 800);
+        }
+      });
+    });
+  });
+</script></main><footer class="w-full bg-surface-container-low text-on-surface-variant mt-space-xl shadow-[0_-1px_12px_rgba(76,29,149,0.03)]"><div class="max-w-[1180px] mx-auto px-margin md:px-margin-md lg:px-margin-lg py-space-lg"><div class="flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-wrap items-center justify-center md:justify-start gap-x-space-md gap-y-1 font-body-sm text-body-sm"><span class="flex items-center gap-1 text-on-surface"><span class="material-symbols-outlined text-[16px] text-primary">lock</span>100% Client-Side Encryption Available</span><span class="text-outline-variant hidden sm:inline">•</span><span>Zero AI Model Training on Private Data</span><span class="text-outline-variant hidden sm:inline">•</span><span class="flex items-center gap-1">Verified Helplines: <span class="font-medium text-on-surface">1930 (Cyber)</span> | <span class="font-medium text-on-surface">181 (Women)</span> | <span class="font-medium text-on-surface">112 (Police)</span></span></div><div class="flex items-center gap-space-md"><a class="inline-flex items-center gap-1.5 px-space-md py-1.5 bg-surface-container-highest hover:bg-secondary-fixed text-on-surface hover:text-on-secondary-fixed font-label-sm text-label-sm rounded-full transition-all group shadow-sm" href="https://www.google.com" rel="nofollow noopener noreferrer"><span class="material-symbols-outlined text-[16px] text-secondary group-hover:rotate-45 transition-transform">power_settings_new</span><span>Quick Close / Safe Exit (Esc)</span></a></div></div></div></footer>
+
+<div id="sheild-modal-backdrop" class="fixed inset-0 bg-inverse-surface/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-space-md transition-opacity"><div id="sheild-modal-container" class="bg-surface-container-lowest text-on-surface rounded-2xl shadow-xl max-w-lg w-full p-space-lg relative flex flex-col gap-space-md border border-surface-container-high transform transition-transform"><div class="flex items-center justify-between pb-space-xs border-b border-surface-container-high"><div class="flex items-center gap-2" id="sheild-modal-header"><span class="material-symbols-outlined text-primary text-[24px]" id="sheild-modal-icon">verified_user</span><h3 class="font-headline-sm text-headline-sm text-primary" id="sheild-modal-title">SHEild Safety Action</h3></div><button id="sheild-modal-close" class="p-1 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" aria-label="Close dialog"><span class="material-symbols-outlined text-[20px]">close</span></button></div><div id="sheild-modal-body" class="font-body-md text-body-md text-on-surface-variant leading-relaxed"></div><div id="sheild-modal-actions" class="flex items-center justify-end gap-space-sm pt-space-xs"></div></div></div><div id="sheild-toast" class="fixed bottom-6 right-6 z-50 hidden bg-inverse-surface text-inverse-on-surface px-space-md py-3 rounded-xl shadow-lg flex items-center gap-3 border border-surface-container-highest/20 transition-all"><span class="material-symbols-outlined text-emerald-400 text-[20px]" id="sheild-toast-icon">check_circle</span><span id="sheild-toast-msg" class="font-label-md text-label-md">Action executed</span></div><script>
+(() => {
+  const backdrop = document.getElementById('sheild-modal-backdrop');
+  const closeBtn = document.getElementById('sheild-modal-close');
+  const modalTitle = document.getElementById('sheild-modal-title');
+  const modalIcon = document.getElementById('sheild-modal-icon');
+  const modalBody = document.getElementById('sheild-modal-body');
+  const modalActions = document.getElementById('sheild-modal-actions');
+  const toast = document.getElementById('sheild-toast');
+  const toastMsg = document.getElementById('sheild-toast-msg');
+  const toastIcon = document.getElementById('sheild-toast-icon');
+
+  function showToast(msg, icon = 'check_circle') {
+    if (!toast) return;
+    toastMsg.textContent = msg;
+    toastIcon.textContent = icon;
+    toast.classList.remove('hidden');
+    setTimeout(() => {
+      toast.classList.add('hidden');
+    }, 3200);
+  }
+
+  function openModal({ title, icon, iconColor = 'text-primary', contentHtml, actionsHtml }) {
+    if (!backdrop) return;
+    modalTitle.textContent = title;
+    modalIcon.textContent = icon;
+    modalIcon.className = `material-symbols-outlined ${iconColor} text-[24px]`;
+    modalBody.innerHTML = contentHtml;
+    modalActions.innerHTML = actionsHtml || `<button onclick="document.getElementById('sheild-modal-backdrop').classList.add('hidden')" class="px-space-md py-1.5 bg-primary-container text-on-primary font-label-md rounded-full hover:bg-primary transition-all">Done</button>`;
+    backdrop.classList.remove('hidden');
+  }
+
+  function closeModal() {
+    if (backdrop) backdrop.classList.add('hidden');
+  }
+
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+  if (backdrop) {
+    backdrop.addEventListener('click', (e) => {
+      if (e.target === backdrop) closeModal();
+    });
+  }
+
+  // Emergency Panic Quick Close Escape Action
+  function triggerSafeExit() {
+    showToast('Safe exit activated. Redirecting to weather/search...', 'power_settings_new');
+    document.title = 'Google Search';
+    setTimeout(() => {
+      window.location.replace('https://www.google.com');
+    }, 250);
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (backdrop && !backdrop.classList.contains('hidden')) {
+        closeModal();
+      } else {
+        triggerSafeExit();
+      }
+    }
+  });
+
+  document.querySelectorAll('a[href="https://www.google.com"]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      triggerSafeExit();
+    });
+  });
+
+  // Wire up Helpline links
+  document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const tel = link.getAttribute('href').replace('tel:', '');
+      let label = 'Emergency Helpline';
+      if (tel === '1930') label = 'National Cyber Crime Reporting Helpline (1930)';
+      if (tel === '181') label = 'Women Helpline (181 - 24x7)';
+      if (tel === '112') label = 'All-India National Emergency Helpline (112)';
+      openModal({
+        title: label,
+        icon: 'support_agent',
+        iconColor: 'text-secondary',
+        contentHtml: `<p class="mb-3">You are about to connect to <strong>${tel}</strong>. All calls are free and confidential under Indian national safety protocols.</p><div class="p-3 bg-secondary-fixed text-on-secondary-fixed rounded-xl font-label-sm"><p class="font-semibold">What to have ready:</p><ul class="list-disc list-inside mt-1"><li>Exact phone number or transaction ID (if financial)</li><li>Platform name (WhatsApp, Instagram, UPI)</li><li>Your location if immediate dispatch is needed</li></ul></div>`,
+        actionsHtml: `<button onclick="document.getElementById('sheild-modal-backdrop').classList.add('hidden')" class="px-3 py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container-high font-label-md">Cancel</button><a href="tel:${tel}" class="px-4 py-1.5 bg-secondary text-on-secondary font-label-md font-semibold rounded-full hover:bg-on-secondary-fixed-variant transition-all flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">call</span><span>Call ${tel} Now</span></a>`
+      });
+    });
+  });
+
+  // 60-Second Security Check
+  const secCheckBtn = document.querySelector('button:has(span), button') || null;
+  document.querySelectorAll('button').forEach(btn => {
+    if (btn.textContent.includes('Run 60-Second Security Check')) {
+      btn.addEventListener('click', () => {
+        btn.disabled = true;
+        btn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">sync</span> Scanning device protections...';
+        setTimeout(() => {
+          btn.disabled = false;
+          btn.innerHTML = 'Run 60-Second Security Check';
+          openModal({
+            title: '60-Second Security Check: Complete',
+            icon: 'verified',
+            iconColor: 'text-emerald-600',
+            contentHtml: '<div class="flex flex-col gap-2"><div class="flex items-center justify-between p-2 bg-emerald-100 text-emerald-700 rounded-lg font-label-sm"><span>SIM Swap & OTP Lock:</span><strong class="text-emerald-800">Protected (Carrier Active)</strong></div><div class="flex items-center justify-between p-2 bg-emerald-100 text-emerald-700 rounded-lg font-label-sm"><span>WhatsApp Two-Step Verification:</span><strong class="text-emerald-800">Verified & Valid</strong></div><div class="flex items-center justify-between p-2 bg-secondary-fixed text-on-secondary-fixed rounded-lg font-label-sm"><span>Public Profile Visibility:</span><strong>1 Recommendation (LinkedIn Search)</strong></div><p class="font-body-sm text-on-surface-variant mt-1">Overall Readiness increased to <strong>88%</strong>. No malicious permissions detected.</p></div>',
+            actionsHtml: '<button onclick="document.getElementById(\'sheild-modal-backdrop\').classList.add(\'hidden\')" class="px-4 py-1.5 bg-primary-container text-on-primary font-label-md font-semibold rounded-full hover:bg-primary transition-all">Got it</button>'
+          });
+          showToast('Device audit completed successfully!', 'verified');
+        }, 900);
+      });
+    }
+  });
+
+  // Feature Card 1: AI Threat Scanner (Scan Message)
+  document.querySelectorAll('a, button').forEach(el => {
+    const text = el.textContent.trim();
+    if (text.includes('Scan Message')) {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        openModal({
+          title: 'AI Threat Scanner: Inspect Message',
+          icon: 'chat_bubble_outline',
+          iconColor: 'text-primary',
+          contentHtml: '<div class="flex flex-col gap-3"><p class="text-on-surface-variant font-body-sm">Paste the suspicious SMS, WhatsApp, or Instagram DM below. The scan executes client-side on your device:</p><textarea id="threat-input" rows="3" class="w-full p-2.5 rounded-xl border border-surface-container-high focus:outline-none focus:ring-2 focus:ring-primary text-body-sm bg-surface" placeholder="e.g., You won 25,00,000 lottery! Click here to pay release fee immediately or police will arrive..."></textarea><div class="flex items-center gap-2"><button id="test-sample-threat" type="button" class="text-xs text-primary underline font-medium">Insert sample loan threat</button></div><div id="threat-result" class="hidden p-3 rounded-xl bg-surface-container-low font-body-sm"></div></div>',
+          actionsHtml: '<button onclick="document.getElementById(\'sheild-modal-backdrop\').classList.add(\'hidden\')" class="px-3 py-1.5 text-on-surface-variant hover:bg-surface-container-high rounded-full font-label-md">Close</button><button id="analyze-threat-btn" class="px-4 py-1.5 bg-primary-container text-on-primary font-label-md font-semibold rounded-full hover:bg-primary transition-all flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">search_check</span><span>Analyze Text</span></button>'
+        });
+
+        setTimeout(() => {
+          const sampleBtn = document.getElementById('test-sample-threat');
+          const input = document.getElementById('threat-input');
+          const analyzeBtn = document.getElementById('analyze-threat-btn');
+          const result = document.getElementById('threat-result');
+          if (sampleBtn && input) {
+            sampleBtn.addEventListener('click', () => {
+              input.value = 'URGENT: Your loan penalty overdue. We have access to your contacts list and photos. Pay Rs. 4,500 via UPI within 2 hours or photos will be sent to family.';
+            });
+          }
+          if (analyzeBtn && input && result) {
+            analyzeBtn.addEventListener('click', () => {
+              if (!input.value.trim()) {
+                input.focus();
+                return;
+              }
+              result.className = 'p-3 rounded-xl bg-secondary-fixed text-on-secondary-fixed font-body-sm flex flex-col gap-1.5';
+              result.innerHTML = '<div class="flex items-center gap-1.5 font-bold text-secondary text-label-md"><span class="material-symbols-outlined text-[18px]">warning</span><span>Predatory Harassment & Extortion Identified</span></div><p>High probability of predatory loan app extortion tactic. Never transfer funds or yield to blackmail. Do not delete message — save to Evidence Vault.</p>';
+              result.classList.remove('hidden');
+              showToast('Threat analysis generated!', 'security_update_warning');
+            });
+          }
+        }, 50);
+      });
+    }
+
+    // Feature Card 2: Safe Link Guard (Verify URL)
+    if (text.includes('Verify URL')) {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        openModal({
+          title: 'Safe Link Guard: URL Sandbox',
+          icon: 'link',
+          iconColor: 'text-secondary',
+          contentHtml: '<div class="flex flex-col gap-3"><p class="text-on-surface-variant font-body-sm">Enter any suspicious web address, link shortener, or banking URL to safely preview redirect destination:</p><input id="url-input" type="text" class="w-full p-2.5 rounded-xl border border-surface-container-high focus:outline-none focus:ring-2 focus:ring-secondary text-body-sm bg-surface" placeholder="https://sbi-kyc-update-login.top/login" value="https://sbi-kyc-update-login.top/login"><div id="url-result" class="hidden p-3 rounded-xl font-body-sm"></div></div>',
+          actionsHtml: '<button onclick="document.getElementById(\'sheild-modal-backdrop\').classList.add(\'hidden\')" class="px-3 py-1.5 text-on-surface-variant hover:bg-surface-container-high rounded-full font-label-md">Cancel</button><button id="inspect-url-btn" class="px-4 py-1.5 bg-primary-container text-on-primary font-label-md font-semibold rounded-full hover:bg-primary transition-all flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">travel_explore</span><span>Inspect Link</span></button>'
+        });
+        setTimeout(() => {
+          const inspectBtn = document.getElementById('inspect-url-btn');
+          const urlResult = document.getElementById('url-result');
+          if (inspectBtn && urlResult) {
+            inspectBtn.addEventListener('click', () => {
+              urlResult.className = 'p-3 rounded-xl bg-secondary-fixed text-on-secondary-fixed font-body-sm flex flex-col gap-1.5';
+              urlResult.innerHTML = '<strong class="flex items-center gap-1 text-secondary"><span class="material-symbols-outlined text-[18px]">gpp_bad</span> Malicious Phishing Trap Detected</strong><span>The domain is an impersonation registered 3 days ago mimicking State Bank of India. It attempts credential interception. <strong>Status: Blocked.</strong></span>';
+              urlResult.classList.remove('hidden');
+              showToast('Phishing attempt flagged and logged!', 'verified');
+            });
+          }
+        }, 50);
+      });
+    }
+
+    // Feature Card 3: Identity Shield (Review Security)
+    if (text.includes('Review Security')) {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        openModal({
+          title: 'Identity Shield: Rapid Social Lockdown',
+          icon: 'lock_reset',
+          iconColor: 'text-primary',
+          contentHtml: '<div class="flex flex-col gap-2 font-body-sm text-on-surface-variant"><p>Select an action to safeguard your accounts against deepfakes, clone profiles, or unauthorized tags:</p><div class="flex flex-col gap-2 mt-1"><button onclick="this.classList.toggle(\'bg-emerald-100\');" class="p-2.5 text-left rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all flex items-center justify-between"><span>🔒 Lock Instagram profile to non-followers</span><span class="material-symbols-outlined text-emerald-600 text-[18px]">check</span></button><button onclick="this.classList.toggle(\'bg-emerald-100\');" class="p-2.5 text-left rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all flex items-center justify-between"><span>🚫 Disable external tagging without approval</span><span class="material-symbols-outlined text-primary text-[18px]">toggle_on</span></button><button onclick="this.classList.toggle(\'bg-emerald-100\');" class="p-2.5 text-left rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all flex items-center justify-between"><span>🛡️ Request Meta takedown for impersonating profile</span><span class="material-symbols-outlined text-primary text-[18px]">send</span></button></div></div>',
+          actionsHtml: '<button onclick="document.getElementById(\'sheild-modal-backdrop\').classList.add(\'hidden\')" class="px-4 py-1.5 bg-primary-container text-on-primary font-label-md font-semibold rounded-full hover:bg-primary transition-all">Apply All Protections</button>'
+        });
+      });
+    }
+
+    // Feature Card 4: Open Vault
+    if (text.includes('Open Vault')) {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        openModal({
+          title: 'Evidence Vault: Client-Side Locked',
+          icon: 'lock',
+          iconColor: 'text-primary',
+          contentHtml: '<div class="flex flex-col gap-2.5"><p class="font-body-sm text-on-surface-variant">Your evidence items are sealed with local SHA-256 cryptographic signatures conforming to Section 65B of Indian Evidence Act.</p><div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between font-label-sm"><span>2 Evidence Packages Preserved</span><span class="px-2 py-0.5 bg-emerald-100 text-emerald-700 rounded-full font-bold">Tamper-Proof</span></div><div class="flex flex-col gap-1.5 text-xs text-on-surface-variant"><div>• <strong>Item #EV-8291:</strong> Instagram harassment screenshots (2 images)</div><div>• <strong>Item #EV-8292:</strong> Lottery scam SMS (+91 98765 43210)</div></div></div>',
+          actionsHtml: '<button onclick="document.getElementById(\'sheild-modal-backdrop\').classList.add(\'hidden\')" class="px-3 py-1.5 text-on-surface-variant hover:bg-surface-container-high rounded-full font-label-md">Close</button><button onclick="alert(\'Evidence archive encrypted with local PIN.\');document.getElementById(\'sheild-modal-backdrop\').classList.add(\'hidden\')" class="px-4 py-1.5 bg-primary-container text-on-primary font-label-md font-semibold rounded-full hover:bg-primary transition-all flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">file_download</span><span>Export PDF Dossier</span></button>'
+        });
+      });
+    }
+
+    // Feature Card 5: Start Report
+    if (text.includes('Start Report')) {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        openModal({
+          title: 'Guided Complaint Filing: Cyber Cell & 1930',
+          icon: 'assignment_turned_in',
+          iconColor: 'text-secondary',
+          contentHtml: '<div class="flex flex-col gap-3 font-body-sm text-on-surface-variant"><p>We assist in generating a formalized complaint narrative structured for National Cyber Crime Reporting Portal (cybercrime.gov.in) or local police station:</p><div class="flex flex-col gap-1.5"><label class="font-semibold text-on-surface text-label-sm">Incident Category:</label><select class="p-2 rounded-lg border border-surface-container-high bg-surface text-on-surface font-label-sm"><option>Women / Child Related Online Cyber Crime</option><option>Online Financial Fraud (UPI / Bank)</option><option>Cyber Bullying / Stalking / Blackmail</option><option>Deepfake / Morphing / Identity Impersonation</option></select></div><div class="p-2.5 bg-secondary-fixed/50 rounded-xl text-xs text-on-secondary-fixed"><span>💡 You can report anonymously or request a female investigation officer.</span></div></div>',
+          actionsHtml: '<button onclick="document.getElementById(\'sheild-modal-backdrop\').classList.add(\'hidden\')" class="px-3 py-1.5 text-on-surface-variant hover:bg-surface-container-high rounded-full font-label-md">Later</button><button onclick="window.open(\'https://cybercrime.gov.in\', \'_blank\');document.getElementById(\'sheild-modal-backdrop\').classList.add(\'hidden\')" class="px-4 py-1.5 bg-secondary text-on-secondary font-label-md font-semibold rounded-full hover:bg-on-secondary-fixed-variant transition-all flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">launch</span><span>Open cybercrime.gov.in</span></button>'
+        });
+      });
+    }
+
+    // Feature Card 6: Explore Lessons
+    if (text.includes('Explore Lessons')) {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        openModal({
+          title: 'Safety Academy: Interactive Lessons',
+          icon: 'school',
+          iconColor: 'text-primary',
+          contentHtml: '<div class="flex flex-col gap-2"><p class="font-body-sm text-on-surface-variant">Select a 3-minute interactive scenario:</p><div class="flex flex-col gap-2 mt-1"><div class="p-2.5 bg-surface-container-low rounded-xl flex items-center justify-between hover:bg-surface-container-high cursor-pointer transition-all"><div><strong class="font-label-md text-on-surface block">Spotting Honeytrap Extortion Tactics</strong><span class="text-xs text-on-surface-variant">3 mins • Audio in Telugu, Hindi & English</span></div><span class="material-symbols-outlined text-primary">play_circle</span></div><div class="p-2.5 bg-surface-container-low rounded-xl flex items-center justify-between hover:bg-surface-container-high cursor-pointer transition-all"><div><strong class="font-label-md text-on-surface block">Safe UPI QR Codes & Request Money Traps</strong><span class="text-xs text-on-surface-variant">2.5 mins • Audio in 9 languages</span></div><span class="material-symbols-outlined text-primary">play_circle</span></div></div></div>',
+          actionsHtml: '<button onclick="document.getElementById(\'sheild-modal-backdrop\').classList.add(\'hidden\')" class="px-4 py-1.5 bg-primary-container text-on-primary font-label-md font-semibold rounded-full hover:bg-primary transition-all">Close</button>'
+        });
+      });
+    }
+  });
+
+  // Audio read aloud buttons
+  document.querySelectorAll('button[aria-label="Read description aloud"]').forEach((btn, idx) => {
+    btn.addEventListener('click', () => {
+      const cardTitle = btn.closest('.group')?.querySelector('h3')?.textContent || 'Card';
+      showToast(`Audio narration playing for: ${cardTitle}`, 'volume_up');
+      btn.classList.add('text-primary', 'bg-primary-fixed');
+      setTimeout(() => {
+        btn.classList.remove('text-primary', 'bg-primary-fixed');
+      }, 2500);
+    });
+  });
+
+  // Listen Now button on spotlight
+  document.querySelectorAll('button').forEach(btn => {
+    if (btn.textContent.includes('Listen Now')) {
+      btn.addEventListener('click', () => {
+        showToast('Playing: Recognizing Impersonation on Messaging Apps (Audio Stream Active)', 'headphones');
+      });
+    }
+  });
+
+  // Clear local history button
+  document.querySelectorAll('button').forEach(btn => {
+    if (btn.textContent.includes('Clear Local History')) {
+      btn.addEventListener('click', () => {
+        if (confirm('Clear all temporary timeline items from local device storage?')) {
+          showToast('Local history successfully sanitized.', 'delete_sweep');
+        }
+      });
+    }
+  });
+
+  // Dialect / Language chips on footer & quick-bar
+  document.querySelectorAll('.cursor-pointer').forEach(chip => {
+    if (chip.textContent.includes('(') || chip.textContent === 'English') {
+      chip.addEventListener('click', () => {
+        showToast(`Language set to ${chip.textContent.trim()}`, 'translate');
+      });
+    }
+  });
+})();
+</script></body></html>

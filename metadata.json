@@ -1,0 +1,6 @@
+{
+  "name": "SHEild",
+  "description": "Empathetic digital safety companion for women featuring AI threat scanning, a client-side SHA-256 private evidence vault, identity protection, and guided cybercrime reporting.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
